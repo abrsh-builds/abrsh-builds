@@ -5,11 +5,10 @@
 
 <div align="center">
 
-<img src="https://github.com/abrsh-builds.png" width="120" height="120" alt="Abreham Abyu GitHub profile picture" />
 
 <br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:0e7490&height=145&section=header&text=Abreham%20Abyu&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Web%20%26%20Mobile%20App%20Developer&descSize=17&descAlignY=68" alt="Abreham Abyu profile banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:0e7490&height=145&section=header&text=Hey%2C%20I%27m%20Abrsh&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Web%20%26%20Mobile%20App%20Developer&descSize=17&descAlignY=68" alt="Abreham Abyu profile banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Web+%26+Mobile+App+Developer;Growing+toward+Full-Stack+Development;Building+useful+digital+experiences" alt="Animated introduction" />
 
@@ -98,16 +97,6 @@ I build web and mobile applications, with a focus on clean interfaces and practi
 <div align="center">
 
 <img width="85%" src="https://github-contributor-stats.vercel.app/api?username=abrsh-builds&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abrsh-builds&bg_color=0d1117&color=22d3ee&line=0891b2&point=67e8f9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
