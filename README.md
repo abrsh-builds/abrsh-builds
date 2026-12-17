@@ -5,6 +5,10 @@
 
 <div align="center">
 
+<img src="https://github.com/abrsh-builds.png" width="120" height="120" alt="Abreham Abyu GitHub profile picture" />
+
+<br />
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:0e7490&height=145&section=header&text=Abreham%20Abyu&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Web%20%26%20Mobile%20App%20Developer&descSize=17&descAlignY=68" alt="Abreham Abyu profile banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Web+%26+Mobile+App+Developer;Growing+toward+Full-Stack+Development;Building+useful+digital+experiences" alt="Animated introduction" />
@@ -20,30 +24,9 @@
 
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I'm **Abreham Abyu**, a Software Engineering student and **Web & Mobile App Developer**.
 
-I'm **Abreham Abyu**, a Software Engineering student and a **Web & Mobile App Developer**.
-
-I enjoy creating responsive websites and mobile applications, turning ideas into practical digital experiences, and continuously improving my development skills.
-
-My next big step is **Full-Stack Development**. I'm working toward building complete applications for both web and mobile — from polished user interfaces to the backend systems that power them.
-
-</td>
-<td width="42%" valign="top">
-
-| | What I'm focused on |
-|:--|:--|
-| 🌐 | Web application development |
-| 📱 | Mobile app development |
-| ⚛️ | React and React Native |
-| 🚀 | Growing into full-stack development |
-| 🧠 | Learning by building real projects |
-
-</td>
-</tr>
-</table>
+I build web and mobile applications, with a focus on clean interfaces and practical user experiences. I'm expanding my skills toward **full-stack development** for both platforms.
 
 ---
 
@@ -53,17 +36,31 @@ My next big step is **Full-Stack Development**. I'm working toward building comp
 
 **Languages**
 
+<br />
+
 <img src="https://skillicons.dev/icons?i=cpp,java,js" alt="C++, Java and JavaScript" />
+
+<br />
 
 **Web Development**
 
+<br />
+
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,vite,vercel" alt="HTML, CSS, Bootstrap, React, Vite and Vercel" />
+
+<br />
 
 **Mobile Development**
 
+<br />
+
 <img src="https://skillicons.dev/icons?i=react,expo" alt="React Native and Expo" />
 
+<br />
+
 **Tools & Design**
+
+<br />
 
 <img src="https://skillicons.dev/icons?i=npm,figma,github,git,docker" alt="npm, Figma, GitHub, Git and Docker" />
 
@@ -90,7 +87,7 @@ My next big step is **Full-Stack Development**. I'm working toward building comp
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=abrsh-builds&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
+<img width="100%" src="https://gitshine.com/trophy?username=abrsh-builds&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
 
 </div>
 
