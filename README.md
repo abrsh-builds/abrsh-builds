@@ -5,10 +5,10 @@
 
 <div align="center">
 
-
 <br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:0e7490&height=145&section=header&text=Hey%2C%20I%27m%20Abrsh&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Web%20%26%20Mobile%20App%20Developer&descSize=17&descAlignY=68" alt="Abreham Abyu profile banner" />
+<h1 align="center">Hey, I'm Abrsh 👋</h1>
+<h3 align="center">Web &amp; Mobile App Developer</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Web+%26+Mobile+App+Developer;Growing+toward+Full-Stack+Development;Building+useful+digital+experiences" alt="Animated introduction" />
 
