@@ -8,9 +8,9 @@
 <br />
 
 <h1 align="center">Hey, I'm Abrsh 👋</h1>
-<h3 align="center">Web &amp; Mobile App Developer</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Web+%26+Mobile+App+Developer;Growing+toward+Full-Stack+Development;Building+useful+digital+experiences" alt="Animated introduction" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Web+%26+Mobile+App+Developer;Growing+toward+Full-Stack+Development;Building+fast+and+scalable+systems" alt="Animated introduction" />
 
 <p>
   <a href="https://github.com/abrsh-builds"><img src="https://img.shields.io/badge/GitHub-abrsh--builds-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
