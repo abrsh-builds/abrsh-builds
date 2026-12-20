@@ -44,7 +44,10 @@ I build web and mobile applications, with a focus on clean interfaces and practi
   <tr>
     <td width="50%" valign="top" align="center">
       <h3>Mobile Development</h3>
-      <img src="https://skillicons.dev/icons?i=react,expo,convex" alt="React Native, Expo and Convex" />
+      <img src="https://skillicons.dev/icons?i=react" alt="React Native" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+      <img src="https://img.shields.io/badge/Convex-EE342F?style=for-the-badge&logo=convex&logoColor=white" alt="Convex" />
     </td>
     <td width="50%" valign="top" align="center">
       <h3>Tools & Design</h3>
