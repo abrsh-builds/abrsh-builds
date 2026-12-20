@@ -9,7 +9,6 @@
 
 <h1 align="center">Hey, I'm Abrsh 👋</h1>
 
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Web+%26+Mobile+App+Developer;Growing+toward+Full-Stack+Development;Building+fast+and+scalable+systems" alt="Animated introduction" />
 
 <p>
@@ -31,39 +30,28 @@ I build web and mobile applications, with a focus on clean interfaces and practi
 
 ## 💻 Tech Stack
 
-<div align="center">
-
-**Languages**
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=cpp,java,js,ts" alt="C++, Java, JavaScript and TypeScript" />
-
-<br />
-
-**Web Development**
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,vite,vercel" alt="HTML, CSS, Bootstrap, React, Vite and Vercel" />
-
-<br />
-
-**Mobile Development**
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=react,expo" alt="React Native and Expo" />
-
-<br />
-
-**Tools & Design**
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=npm,figma,github,git,docker,vscode" alt="npm, Figma, GitHub, Git, Docker and Visual Studio Code" />
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>Languages</h3>
+      <img src="https://skillicons.dev/icons?i=cpp,java,js,ts" alt="C++, Java, JavaScript and TypeScript" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>Web Development</h3>
+      <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,vite,vercel" alt="HTML, CSS, Bootstrap, React, Vite and Vercel" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>Mobile Development</h3>
+      <img src="https://skillicons.dev/icons?i=react,expo,convex" alt="React Native, Expo and Convex" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>Tools & Design</h3>
+      <img src="https://skillicons.dev/icons?i=npm,figma,github,git,docker,vscode" alt="npm, Figma, GitHub, Git, Docker and Visual Studio Code" />
+    </td>
+  </tr>
+</table>
 
 ---
 
