@@ -37,7 +37,7 @@ I build web and mobile applications, with a focus on clean interfaces and practi
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js" alt="C++, Java and JavaScript" />
+<img src="https://skillicons.dev/icons?i=cpp,java,js,ts" alt="C++, Java, JavaScript and TypeScript" />
 
 <br />
 
@@ -61,7 +61,7 @@ I build web and mobile applications, with a focus on clean interfaces and practi
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=npm,figma,github,git,docker" alt="npm, Figma, GitHub, Git and Docker" />
+<img src="https://skillicons.dev/icons?i=npm,figma,github,git,docker,vscode" alt="npm, Figma, GitHub, Git, Docker and Visual Studio Code" />
 
 </div>
 
